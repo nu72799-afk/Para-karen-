@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi Karen 💖</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #5a3e36;
+            overflow-x: hidden;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 25px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            padding: 40px 30px;
+            max-width: 800px;
+            width: 100%;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        h1 {
+            color: #d46a6a;
+            margin-bottom: 25px;
+            font-size: 2.8rem;
+            font-weight: 300;
+        }
+        
+        .heart {
+            color: #ff6b6b;
+            font-size: 2.2rem;
+            margin: 0 10px;
+            display: inline-block;
+            animation: pulse 1.5s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+            100% { transform: scale(1); }
+        }
+        
+        .message-container {
+            background: linear-gradient(135deg, #fff9f9, #fff0f0);
+            border-radius: 20px;
+            padding: 30px;
+            margin: 25px 0;
+            border: 2px solid #ffd6d6;
+            text-align: left;
+        }
+        
+        .message {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin: 20px 0;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 15px;
+            border-left: 4px solid #ff6b6b;
+        }
+        
+        .special-kittens {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .kitten-item {
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .kitten-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 15px;
+            border: 4px solid #ffc3a0;
+        }
+
+        .kitten-text {
+            font-size: 1.1rem;
+            color: #5a3e36;
+            margin: 10px 0;
+        }
+
+        button {
+            background: linear-gradient(45deg, #ff6b6b, #ff8e8e);
+            color: white;
+            border: none;
+            padding: 16px 35px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            margin: 12px;
+            transition: all 0.3s ease;
+        }
+        
+        button:hover {
+            transform: translateY(-3px);
+        }
+
+        .promise-box {
+            background: linear-gradient(135deg, #fff5f5, #ffe8e8);
+            border: 3px solid #ff6b6b;
+            border-radius: 20px;
+            padding: 25px;
+            margin: 25px 0;
+        }
+
+        .promise-item {
+            background: white;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 12px;
+            border-left: 4px solid #ff6b6b;
+            text-align: left;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 1rem;
+            color: #a78a7f;
+            padding: 20px;
+        }
+
+        @media (min-width: 768px) {
+            .special-kittens {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Para mi Karen <span class="heart">❤</span></h1>
+        
+        <div class="message-container">
+            <div class="message">
+                <p>Mi querida <strong>Karen</strong>,</p>
+            </div>
+            
+            <div class="message">
+                <p>Aunque llevamos pocas semanas como novios, siento que te conozco de toda la vida. Volver a escribirte fue una de las decisiones más bonitas que he tomado.</p>
+            </div>
+            
+            <div class="message">
+                <p>Eres esa persona con la que puedo ser yo mismo, con la que las conversaciones fluyen naturalmente y con la que cada risa parece más genuina.</p>
+            </div>
+        </div>
+
+        <div class="special-kittens">
+            <div class="kitten-item">
+                <img src="https://i.pinimg.com/736x/95/b8/8c/95b88c4bd4c32e1dbbae8e30796ba695.jpg" 
+                     alt="Tú y yo juntos">
+                <div class="kitten-text">
+                    <h3>Tú y Yo 💕</h3>
+                    <p>"You and Me" - Esas tres palabras significan todo para mí. Eres la persona con la que quiero compartir mis días.</p>
+                </div>
+            </div>
+            
+            <div class="kitten-item">
+                <img src="https://i.pinimg.com/originals/07/c9/86/07c9865202554c3f718a87628dbc3bce.jpg" 
+                     alt="Promesa de amor">
+                <div class="kitten-text">
+                    <h3>Mi Compromiso 💍</h3>
+                    <p>Te prometo cuidarte, protegerte y estar siempre a tu lado cuando me necesites.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="promise-box">
+            <h3>💝 Mis Promesas para Ti</h3>
+            <div class="promise-item">
+                <strong>🤗 Te cuidaré</strong> - Siempre velaré por tu bienestar y felicidad
+            </div>
+            <div class="promise-item">
+                <strong>🛡️ Te protegeré</strong> - Estaré ahí para apoyarte en todo momento
+            </div>
+            <div class="promise-item">
+                <strong>💞 Te amaré</strong> - Cada día con más intensidad y sinceridad
+            </div>
+            <div class="promise-item">
+                <strong>🌟 Te valoraré</strong> - Reconociendo lo especial que eres cada día
+            </div>
+        </div>
+
+        <button onclick="showLoveMessage()">💌 Mensaje Especial</button>
+        <button onclick="createHearts()">💖 Sorprendeme</button>
+
+        <footer>
+            <p>Hecho con todo el cariño del mundo para Karen 💝</p>
+            <p>Eres una persona extraordinaria 🌸</p>
+        </footer>
+    </div>
+
+    <script>
+        function showLoveMessage() {
+            alert('💖 Karen, eres lo mejor que me ha pasado. Me encanta cada momento a tu lado. 💖');
+        }
+
+        function createHearts() {
+            alert('❤️❤️❤️ TE AMO KAREN ❤️❤️❤️\n\nEres la mujer más especial del mundo!');
+        }
+
+        // Efectos simples para móviles
+        document.addEventListener('touchstart', function() {
+            document.body.style.background = 'linear-gradient(135deg, #ffc3a0, #ffafbd)';
+        });
+
+        document.addEventListener('touchend', function() {
+            document.body.style.background = 'linear-gradient(135deg, #ffafbd, #ffc3a0)';
+        });
+    </script>
+</body>
+</html>
